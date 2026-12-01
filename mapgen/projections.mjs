@@ -26,5 +26,8 @@ export const italy = geoConicConformal().parallels([38, 46]).rotate([-12.5, 0]).
 const jpBox = { type: 'MultiPoint', coordinates: [[119.8, 21.8], [119.8, 46.3], [146.5, 46.3], [146.5, 21.8], [133, 46.8], [133, 21.5]] };
 export const japan = geoConicConformal().parallels([28, 42]).rotate([-133, 0]).fitWidth(800, jpBox);
 
+const daBox = { type: 'MultiPoint', coordinates: [[5.2, 45.8], [5.2, 55.2], [17.6, 55.2], [17.6, 45.8], [11.4, 55.4], [11.4, 45.6]] };
+export const germanyAustria = geoConicConformal().parallels([47, 54]).rotate([-11.4, 0]).fitWidth(800, daBox);
+
 export const params = p => ({ scale: p.scale(), translate: p.translate(), rotate: p.rotate(), parallels: p.parallels ? p.parallels() : null });
 export { geoPath };

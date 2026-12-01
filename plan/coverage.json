@@ -1036,7 +1036,18 @@
      ]
     }
    ],
-   "visits": []
+   "visits": [
+    {
+     "date": "2026-12-23",
+     "place": "Vienna",
+     "day": "vienna"
+    },
+    {
+     "date": "2026-12-24",
+     "place": "Salzburg",
+     "day": "salzburg"
+    }
+   ]
   },
   "AZE": {
    "name": "Azerbaijan",
@@ -5667,7 +5678,28 @@
      ]
     }
    ],
-   "visits": []
+   "visits": [
+    {
+     "date": "2026-12-21",
+     "place": "Bavaria",
+     "day": "bavaria"
+    },
+    {
+     "date": "2026-12-22",
+     "place": "Berlin",
+     "day": "berlin"
+    },
+    {
+     "date": "2026-12-25",
+     "place": "Hamburg",
+     "day": "hamburg"
+    },
+    {
+     "date": "2026-12-26",
+     "place": "North Rhine-Westphalia",
+     "day": "rhineland"
+    }
+   ]
   },
   "GHA": {
    "name": "Ghana",
