@@ -2103,5 +2103,223 @@
    33.88,
    "Shikoku's northwest coast"
   ]
+ },
+ "da": {
+  "Munich": [
+   "On the Isar River about 30 miles north of the Alps, about 20 miles northeast of long, thin Lake Starnberg.",
+   11.32,
+   47.9,
+   "Lake Starnberg"
+  ],
+  "Augsburg": [
+   "Where two Alpine rivers meet, about 26 miles north of Lake Ammersee and 35 miles west of Munich.",
+   11.12,
+   48.0,
+   "Lake Ammersee"
+  ],
+  "Regensburg": [
+   "At the northernmost bend of the Danube, where the smaller Regen River flows in.",
+   12.1,
+   49.02,
+   "Danube bend"
+  ],
+  "Würzburg": [
+   "On the Main River in northern Bavaria, inside a big zigzag of the river lined with vineyards.",
+   9.93,
+   49.79,
+   "Main River"
+  ],
+  "Passau": [
+   "Where three rivers meet right on the Austrian border: the Inn, the Ilz and the Danube.",
+   13.47,
+   48.574,
+   "Where three rivers meet"
+  ],
+  "Ingolstadt": [
+   "On the Danube about 45 miles north of Munich, in the middle of Bavaria.",
+   11.42,
+   48.76,
+   "Danube"
+  ],
+  "Berlin": [
+   "On the Spree River in flat country full of lakes, just east of the big lakes along the Havel River.",
+   13.17,
+   52.44,
+   "Havel lakes"
+  ],
+  "Potsdam": [
+   "Among the lakes of the Havel River just southwest of Berlin.",
+   13.0,
+   52.4,
+   "Havel lakes"
+  ],
+  "Frankfurt (Oder)": [
+   "On the Oder River, which forms the border to the east, about 50 miles east of Berlin.",
+   14.56,
+   52.35,
+   "Oder River"
+  ],
+  "Cottbus": [
+   "About 70 miles southeast of Berlin, beside a big lake made by flooding an old open-pit coal mine.",
+   14.43,
+   51.79,
+   "Flooded coal-mine lake"
+  ],
+  "Oranienburg": [
+   "On the Havel River about 20 miles north of central Berlin.",
+   13.24,
+   52.75,
+   "Havel River"
+  ],
+  "Eberswalde": [
+   "About 30 miles northeast of Berlin, about 6 miles southeast of long Lake Werbellin.",
+   13.74,
+   52.93,
+   "Lake Werbellin"
+  ],
+  "Vienna": [
+   "At the eastern foot of the wooded Vienna Woods hills, where the Alps finally run out onto the plain.",
+   16.33,
+   48.27,
+   "Kahlenberg, Vienna Woods"
+  ],
+  "Baden": [
+   "A spa town at the edge of the Vienna Woods hills, about 15 miles south of Vienna.",
+   16.1,
+   48.05,
+   "Vienna Woods"
+  ],
+  "St. Pölten": [
+   "About 35 miles west of Vienna, about 10 miles south of Göttweig Abbey on its hilltop.",
+   15.61,
+   48.367,
+   "Göttweig Abbey"
+  ],
+  "Wiener Neustadt": [
+   "On the flat plain about 30 miles south of Vienna, about 20 miles east of the snowy Schneeberg massif.",
+   15.8,
+   47.77,
+   "Schneeberg"
+  ],
+  "Krems": [
+   "At the east end of the Wachau, a narrow valley of vineyards along a big river, about 40 miles west of Vienna.",
+   15.45,
+   48.37,
+   "Wachau valley"
+  ],
+  "Tulln": [
+   "On the flat river plain about 15 miles west of the Kahlenberg, the northern tip of the Vienna Woods.",
+   16.33,
+   48.27,
+   "Kahlenberg, Vienna Woods"
+  ],
+  "Salzburg": [
+   "Where the Salzach River leaves the Alps, about 7 miles north of the steep Untersberg mountain.",
+   12.98,
+   47.71,
+   "Untersberg"
+  ],
+  "Hallein": [
+   "In the narrow Salzach valley about 6 miles east-southeast of the Untersberg mountain.",
+   12.98,
+   47.71,
+   "Untersberg"
+  ],
+  "Bad Ischl": [
+   "In the lake district east of Salzburg, about 9 miles east of Lake Wolfgang.",
+   13.42,
+   47.74,
+   "Lake Wolfgang"
+  ],
+  "Berchtesgaden": [
+   "In a deep mountain valley just over the border in Germany, a few miles north of the long, fjord-like Königssee.",
+   12.98,
+   47.55,
+   "Königssee"
+  ],
+  "Zell am See": [
+   "On the west shore of Lake Zell, in a valley ringed by high Alps.",
+   12.8,
+   47.31,
+   "Lake Zell"
+  ],
+  "Bischofshofen": [
+   "In the Salzach valley about 30 miles south of Salzburg, about 7 miles east of the Hochkönig massif.",
+   13.06,
+   47.42,
+   "Hochkönig"
+  ],
+  "Hamburg": [
+   "About 70 miles up a wide river from the North Sea, built around two city lakes called the Alster.",
+   10.005,
+   53.565,
+   "Alster lakes"
+  ],
+  "Lübeck": [
+   "About 10 miles up the Trave River from the Baltic Sea, about 40 miles northeast of Hamburg.",
+   10.87,
+   53.96,
+   "Mouth of the Trave"
+  ],
+  "Lüneburg": [
+   "At the northern edge of the big open heath, about 30 miles southeast of Hamburg.",
+   10.0,
+   53.2,
+   "Lüneburg Heath"
+  ],
+  "Kiel": [
+   "At the end of the Kiel Fjord, a long, narrow inlet of the Baltic Sea.",
+   10.17,
+   54.38,
+   "Kiel Fjord"
+  ],
+  "Cuxhaven": [
+   "At the mouth of the wide river where it meets the North Sea.",
+   8.75,
+   53.88,
+   "River mouth at the North Sea"
+  ],
+  "Stade": [
+   "About 25 miles west of Hamburg, just south of the wide river.",
+   9.5,
+   53.63,
+   "The wide river"
+  ],
+  "Cologne": [
+   "On the west bank of the Rhine, where the river leaves its hilly gorge and spreads onto the plain.",
+   6.97,
+   50.94,
+   "Rhine at Cologne"
+  ],
+  "Bonn": [
+   "On the Rhine about 15 miles south of Cologne, facing the volcanic Seven Hills across the river.",
+   7.21,
+   50.67,
+   "Seven Hills (Siebengebirge)"
+  ],
+  "Düsseldorf": [
+   "On the Rhine about 20 miles north of Cologne, inside a big loop of the river.",
+   6.75,
+   51.22,
+   "Rhine loop"
+  ],
+  "Dortmund": [
+   "In the Ruhr area about 40 miles northeast of Cologne, about 7 miles north of Lake Hengstey on the Ruhr River.",
+   7.46,
+   51.41,
+   "Lake Hengstey"
+  ],
+  "Koblenz": [
+   "Where the Moselle River joins the Rhine, at the point called the German Corner.",
+   7.606,
+   50.364,
+   "German Corner"
+  ],
+  "Essen": [
+   "In the middle of the Ruhr area, just north of Lake Baldeney on the Ruhr River.",
+   7.03,
+   51.405,
+   "Lake Baldeney"
+  ]
  }
 }
