@@ -2321,5 +2321,223 @@
    51.405,
    "Lake Baldeney"
   ]
+ },
+ "au": {
+  "Sydney": [
+   "On a deep, branching harbor on the east coast, with a wide sandy bay a few miles to the south.",
+   151.25,
+   -33.84,
+   "Sydney Harbour"
+  ],
+  "Newcastle": [
+   "At the mouth of the Hunter River, about 75 miles up the coast from Sydney.",
+   151.79,
+   -32.91,
+   "Hunter River mouth"
+  ],
+  "Wollongong": [
+   "On a thin strip of coast squeezed between a steep green escarpment and the Pacific, about 45 miles south of Sydney.",
+   150.85,
+   -34.4,
+   "Illawarra Escarpment"
+  ],
+  "Canberra": [
+   "Inland among wooded hills, on the shores of a long artificial lake, about 150 miles southwest of Sydney.",
+   149.11,
+   -35.29,
+   "Lake Burley Griffin"
+  ],
+  "Port Macquarie": [
+   "At the mouth of the Hastings River, about 240 miles up the coast from Sydney.",
+   152.91,
+   -31.43,
+   "Hastings River mouth"
+  ],
+  "Bathurst": [
+   "On the far side of the forested Blue Mountains, about 100 miles west of Sydney.",
+   150.31,
+   -33.7,
+   "Blue Mountains"
+  ],
+  "Melbourne": [
+   "At the top of a huge, almost round bay on Australia's south coast.",
+   144.9,
+   -38.1,
+   "Port Phillip Bay"
+  ],
+  "Geelong": [
+   "On the western arm of the same big round bay as Melbourne, about 40 miles southwest of it.",
+   144.42,
+   -38.1,
+   "Corio Bay"
+  ],
+  "Ballarat": [
+   "Inland among old volcanic hills, beside small round Lake Wendouree, about 65 miles west of Melbourne.",
+   143.84,
+   -37.55,
+   "Lake Wendouree"
+  ],
+  "Bendigo": [
+   "About 80 miles north-northwest of Melbourne, about 15 miles west of the big reservoir Lake Eppalock.",
+   144.55,
+   -36.85,
+   "Lake Eppalock"
+  ],
+  "Warrnambool": [
+   "On the open Southern Ocean coast where the Hopkins River meets the sea, far west of Melbourne.",
+   142.5,
+   -38.4,
+   "Hopkins River mouth"
+  ],
+  "Shepparton": [
+   "On flat, green irrigated plains where the Goulburn River meets the Broken River, about 100 miles north of Melbourne.",
+   145.4,
+   -36.37,
+   "Goulburn River"
+  ],
+  "Brisbane": [
+   "On a snaking river that winds about 15 miles to Moreton Bay.",
+   153.25,
+   -27.3,
+   "Moreton Bay"
+  ],
+  "Toowoomba": [
+   "On top of the steep eastern edge of the Great Dividing Range, about 65 miles west of Brisbane.",
+   152.05,
+   -27.55,
+   "Range escarpment"
+  ],
+  "Cairns": [
+   "Where rainforest-covered mountains drop to a mangrove-lined inlet in the tropical far north.",
+   145.78,
+   -16.95,
+   "Trinity Inlet"
+  ],
+  "Townsville": [
+   "On a dry stretch of tropical coast, facing a big hilly island about 5 miles offshore.",
+   146.84,
+   -19.14,
+   "Magnetic Island"
+  ],
+  "Rockhampton": [
+   "On the wide Fitzroy River, about 25 miles inland from where it meets the sea.",
+   150.82,
+   -23.55,
+   "Fitzroy River mouth"
+  ],
+  "Mackay": [
+   "On the coast at the mouth of the Pioneer River, surrounded by green sugarcane fields.",
+   149.2,
+   -21.14,
+   "Pioneer River mouth"
+  ],
+  "Perth": [
+   "On the wide, lake-like Swan River estuary, a few miles up from the Indian Ocean.",
+   115.85,
+   -31.98,
+   "Swan River"
+  ],
+  "Bunbury": [
+   "At the head of a long curving bay, about 95 miles south of Perth.",
+   115.4,
+   -33.55,
+   "Geographe Bay"
+  ],
+  "Geraldton": [
+   "On the Indian Ocean coast about 230 miles north of Perth, where farmland meets the sea.",
+   114.6,
+   -28.77,
+   "Champion Bay"
+  ],
+  "Albany": [
+   "On a big, sheltered natural harbor on Australia's south coast.",
+   117.95,
+   -35.05,
+   "King George Sound"
+  ],
+  "Kalgoorlie": [
+   "In the dry interior about 340 miles east of Perth, next to a gigantic open-pit mine you can see from space.",
+   121.5,
+   -30.78,
+   "Super Pit"
+  ],
+  "Broome": [
+   "On a red-earth peninsula in the far northwest, beside a long white beach on the Indian Ocean.",
+   122.2,
+   -17.93,
+   "Cable Beach"
+  ],
+  "Auckland": [
+   "On a narrow neck of land between two harbors, facing a round volcanic island.",
+   174.86,
+   -36.79,
+   "Rangitoto Island"
+  ],
+  "Wellington": [
+   "On a round harbor on the strait between New Zealand's two main islands.",
+   174.85,
+   -41.28,
+   "Wellington Harbour"
+  ],
+  "Rotorua": [
+   "On the south shore of a big round lake in the middle of the island.",
+   176.27,
+   -38.08,
+   "Lake Rotorua"
+  ],
+  "Napier": [
+   "On the wide curve of Hawke Bay, on the island's east coast.",
+   176.95,
+   -39.4,
+   "Hawke Bay"
+  ],
+  "New Plymouth": [
+   "On the west coast at the foot of Mount Taranaki, a near-perfect cone ringed by forest.",
+   174.06,
+   -39.3,
+   "Mount Taranaki"
+  ],
+  "Tauranga": [
+   "On a big sheltered harbor behind a long sandbar, next to a cone-shaped hill at the harbor mouth.",
+   176.18,
+   -37.63,
+   "Mount Maunganui"
+  ],
+  "Christchurch": [
+   "On a wide flat plain on the east coast, just north of a round, hilly peninsula.",
+   172.9,
+   -43.75,
+   "Banks Peninsula"
+  ],
+  "Dunedin": [
+   "At the head of a long, narrow harbor on the island's southeast coast.",
+   170.65,
+   -45.82,
+   "The harbor"
+  ],
+  "Queenstown": [
+   "On the shore of a long, zigzag lake ringed by mountains.",
+   168.6,
+   -45.1,
+   "Lake Wakatipu"
+  ],
+  "Nelson": [
+   "At the top of the island, on the sunny shore of a wide bay.",
+   173.1,
+   -41.1,
+   "Tasman Bay"
+  ],
+  "Invercargill": [
+   "On flat plains near the island's south coast, across a strait from a big forested island.",
+   168.1,
+   -46.7,
+   "Foveaux Strait"
+  ],
+  "Greymouth": [
+   "On the wild west coast, where the Grey River reaches the Tasman Sea.",
+   171.2,
+   -42.44,
+   "Grey River mouth"
+  ]
  }
 }

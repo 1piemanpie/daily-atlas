@@ -972,7 +972,28 @@
      ]
     }
    ],
-   "visits": []
+   "visits": [
+    {
+     "date": "2026-12-28",
+     "place": "New South Wales",
+     "day": "nsw"
+    },
+    {
+     "date": "2026-12-29",
+     "place": "Victoria",
+     "day": "victoria"
+    },
+    {
+     "date": "2026-12-30",
+     "place": "Queensland",
+     "day": "queensland"
+    },
+    {
+     "date": "2026-12-31",
+     "place": "Western Australia",
+     "day": "westaus"
+    }
+   ]
   },
   "AUT": {
    "name": "Austria",
@@ -10608,20 +10629,23 @@
    "how": "grouped",
    "places": [
     {
-     "name": "Southwest New Zealand",
+     "name": "North Island",
      "subs": [
-      "NZL-5478",
-      "NZL-5479",
-      "NZL-5480"
-     ],
-     "includes": [
-      "Campbell Islands",
-      "Auckland Islands",
-      "Snares Islands"
+      "NZ-NTL",
+      "NZ-AUK",
+      "NZ-WKO",
+      "NZ-BOP",
+      "NZ-GIS",
+      "NZ-HKB",
+      "NZ-TKI",
+      "NZ-MWT",
+      "NZ-WGN",
+      "NZL-5471",
+      "NZL-5476"
      ]
     },
     {
-     "name": "Central New Zealand (around Canterbury)",
+     "name": "South Island",
      "subs": [
       "NZ-CAN",
       "NZ-MBH",
@@ -10631,67 +10655,32 @@
       "NZ-TAS",
       "NZ-WTC",
       "NZL-5477"
-     ],
-     "includes": [
-      "Canterbury",
-      "Marlborough",
-      "Nelson",
-      "Otago",
-      "Southland",
-      "Tasman",
-      "West Coast",
-      "Antipodes Islands"
      ]
     },
     {
-     "name": "Central New Zealand (around Auckland)",
+     "name": "Chatham and outlying islands",
      "subs": [
-      "NZ-AUK",
-      "NZ-NTL",
-      "NZL-5471",
-      "NZL-5476"
-     ],
-     "includes": [
-      "Auckland",
-      "Northland",
-      "Kermadec Islands",
-      "Three Kings Islands"
-     ]
-    },
-    {
-     "name": "Central New Zealand (around Bay of Plenty)",
-     "subs": [
-      "NZ-BOP",
+      "NZL-5478",
+      "NZL-5479",
+      "NZL-5480",
       "NZ-CIT",
-      "NZ-GIS",
-      "NZ-HKB",
-      "NZ-MWT",
-      "NZ-TKI",
-      "NZ-WGN",
-      "NZ-WKO"
-     ],
-     "includes": [
-      "Bay of Plenty",
-      "Chatham Islands",
-      "Gisborne",
-      "Hawke's Bay",
-      "Manawatū-Whanganui",
-      "Taranaki",
-      "Wellington",
-      "Waikato"
-     ]
-    },
-    {
-     "name": "North New Zealand",
-     "subs": [
       "NZL-5472"
-     ],
-     "includes": [
-      "Tokelau"
      ]
     }
    ],
-   "visits": []
+   "visits": [
+    {
+     "date": "2027-01-01",
+     "place": "North Island",
+     "day": "northisland"
+    },
+    {
+     "date": "2027-01-02",
+     "place": "South Island",
+     "day": "southisland"
+    }
+   ],
+   "manual": true
   },
   "NIC": {
    "name": "Nicaragua",
