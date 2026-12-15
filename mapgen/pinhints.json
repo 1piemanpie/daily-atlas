@@ -150,6 +150,222 @@
    -155.87,
    19.69,
    "Hualālai"
+  ],
+  "Phoenix": [
+   "In a wide desert valley along the dry bed of the Salt River, ringed by rocky mountains.",
+   -112.0,
+   33.42,
+   "Salt River"
+  ],
+  "Tucson": [
+   "In a desert basin ringed by four mountain ranges, about 60 miles north of the Mexican border.",
+   -110.8,
+   32.4,
+   "Santa Catalina Mountains"
+  ],
+  "Flagstaff": [
+   "In a big pine forest at the foot of the tall volcanic San Francisco Peaks, about 70 miles south of the Grand Canyon.",
+   -111.68,
+   35.35,
+   "San Francisco Peaks"
+  ],
+  "Yuma": [
+   "Where the Gila River meets the Colorado River, in the state's far southwest corner.",
+   -114.57,
+   32.72,
+   "Gila meets Colorado"
+  ],
+  "Lake Havasu City": [
+   "On the east shore of a long blue reservoir on the Colorado River, right on the California line.",
+   -114.37,
+   34.45,
+   "Lake Havasu"
+  ],
+  "Sedona": [
+   "Among red-rock buttes at the mouth of a forested canyon, about 25 miles south of Flagstaff.",
+   -111.73,
+   34.95,
+   "Oak Creek Canyon"
+  ],
+  "Las Vegas": [
+   "In a wide desert valley just east of the Spring Mountains, whose peaks are snowy in winter.",
+   -115.6,
+   36.27,
+   "Spring Mountains"
+  ],
+  "Reno": [
+   "Where the Truckee River leaves the eastern foot of the Sierra Nevada and heads into the desert.",
+   -119.8,
+   39.52,
+   "Truckee River"
+  ],
+  "Elko": [
+   "On the Humboldt River in high desert, just west of the snowy Ruby Mountains.",
+   -115.45,
+   40.6,
+   "Ruby Mountains"
+  ],
+  "Ely": [
+   "In a high valley in eastern Nevada, about 40 miles west of 13,000-foot Wheeler Peak.",
+   -114.31,
+   39.01,
+   "Wheeler Peak"
+  ],
+  "Laughlin": [
+   "On the Colorado River at Nevada's southern tip, close to where three states meet.",
+   -114.57,
+   35.16,
+   "Colorado River"
+  ],
+  "Winnemucca": [
+   "Where the Humboldt River bends past a lone mountain range in the northern desert.",
+   -117.7,
+   40.97,
+   "Humboldt River"
+  ],
+  "Salt Lake City": [
+   "At the foot of the steep Wasatch Range, about 15 miles southeast of a huge, shallow salt lake.",
+   -111.7,
+   40.7,
+   "Wasatch Range"
+  ],
+  "Ogden": [
+   "Squeezed between the Wasatch Range and the east shore of the Great Salt Lake, about 35 miles north of Salt Lake City.",
+   -112.2,
+   41.2,
+   "Great Salt Lake"
+  ],
+  "Provo": [
+   "On the east shore of big, freshwater Utah Lake, below the Wasatch Range.",
+   -111.8,
+   40.2,
+   "Utah Lake"
+  ],
+  "St. George": [
+   "Where the Virgin River runs through red-rock desert in the state's warm southwest corner.",
+   -113.55,
+   37.08,
+   "Virgin River"
+  ],
+  "Moab": [
+   "On the Colorado River among deep red-rock canyons in eastern Utah.",
+   -109.6,
+   38.6,
+   "Colorado River"
+  ],
+  "Logan": [
+   "In Cache Valley, a green farming valley ringed by mountains near the Idaho line.",
+   -111.85,
+   41.73,
+   "Cache Valley"
+  ],
+  "Denver": [
+   "Where the flat Great Plains meet the Rocky Mountains, on the South Platte River.",
+   -105.0,
+   39.75,
+   "South Platte River"
+  ],
+  "Boulder": [
+   "Right against the mountains, below steep slanted rock slabs, about 25 miles northwest of Denver.",
+   -105.29,
+   39.99,
+   "The Flatirons"
+  ],
+  "Grand Junction": [
+   "Where the Gunnison River joins the Colorado River, below a huge flat-topped mountain.",
+   -108.0,
+   39.03,
+   "Grand Mesa"
+  ],
+  "Durango": [
+   "On the Animas River in a green valley at the southern edge of the San Juan Mountains.",
+   -107.88,
+   37.28,
+   "Animas River"
+  ],
+  "Pueblo": [
+   "On the Arkansas River where it leaves the mountains for the plains, beside a big reservoir.",
+   -104.72,
+   38.27,
+   "Lake Pueblo"
+  ],
+  "Aspen": [
+   "In a narrow valley high in the Rockies, northeast of the twin Maroon Bells peaks.",
+   -106.99,
+   39.07,
+   "Maroon Bells"
+  ],
+  "Albuquerque": [
+   "On the Rio Grande at the foot of the steep Sandia Mountains.",
+   -106.45,
+   35.2,
+   "Sandia Mountains"
+  ],
+  "Santa Fe": [
+   "At the southern tip of the Sangre de Cristo Mountains, about 55 miles northeast of Albuquerque.",
+   -105.8,
+   35.8,
+   "Sangre de Cristo Mountains"
+  ],
+  "Las Cruces": [
+   "On the Rio Grande below the jagged Organ Mountains, about 40 miles north of El Paso.",
+   -106.58,
+   32.35,
+   "Organ Mountains"
+  ],
+  "Roswell": [
+   "On the flat plains of the Pecos River valley in the southeast.",
+   -104.4,
+   33.4,
+   "Pecos River"
+  ],
+  "Farmington": [
+   "Where three rivers meet in the state's northwest corner, near the Four Corners.",
+   -108.2,
+   36.73,
+   "San Juan River"
+  ],
+  "Carlsbad": [
+   "On the Pecos River, about 20 miles east of the Guadalupe Mountains.",
+   -104.6,
+   32.2,
+   "Guadalupe Mountains"
+  ],
+  "Oklahoma City": [
+   "On the North Canadian River in the middle of the state's flat plains.",
+   -97.5,
+   35.47,
+   "North Canadian River"
+  ],
+  "Tulsa": [
+   "On a river about 15 miles downstream of big Keystone Lake, in the green hills of the northeast.",
+   -96.3,
+   36.2,
+   "Keystone Lake"
+  ],
+  "Norman": [
+   "About 20 miles south of Oklahoma City, beside the Canadian River's wide sandy bed.",
+   -97.5,
+   35.15,
+   "Canadian River"
+  ],
+  "Lawton": [
+   "Beside the granite Wichita Mountains, rising out of the southwestern plains.",
+   -98.6,
+   34.75,
+   "Wichita Mountains"
+  ],
+  "Muskogee": [
+   "Near where three big rivers meet in eastern Oklahoma.",
+   -95.3,
+   35.77,
+   "Three Forks"
+  ],
+  "Enid": [
+   "On the flat wheat plains of the north, about 35 miles southeast of a shallow reservoir beside white salt flats.",
+   -98.2,
+   36.75,
+   "Great Salt Plains"
   ]
  },
  "uk": {

@@ -16669,6 +16669,36 @@
      "date": "2026-10-31",
      "place": "Hawaii",
      "day": "hawaii"
+    },
+    {
+     "date": "2027-01-04",
+     "place": "Arizona",
+     "day": "arizona"
+    },
+    {
+     "date": "2027-01-05",
+     "place": "Nevada",
+     "day": "nevada"
+    },
+    {
+     "date": "2027-01-06",
+     "place": "Utah",
+     "day": "utah"
+    },
+    {
+     "date": "2027-01-07",
+     "place": "Colorado",
+     "day": "colorado"
+    },
+    {
+     "date": "2027-01-08",
+     "place": "New Mexico",
+     "day": "newmexico"
+    },
+    {
+     "date": "2027-01-09",
+     "place": "Oklahoma",
+     "day": "oklahoma"
     }
    ]
   },
