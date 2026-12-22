@@ -37,3 +37,6 @@ const auMain = geoConicConformal().parallels([-18, -40]).rotate([-145, 0]).fitWi
 // genau.mjs draws New Zealand at twice the scale, anchored near its real place; this undoes either projection
 const auNZ = (() => { const at = auMain([172.5, -41]), p = geoConicConformal().parallels([-36, -46]).rotate([-172.5, 0]).scale(auMain.scale() * 2).translate([0, 0]), o = p([172.5, -41]); return p.translate([at[0] - o[0] + 25, at[1] - o[1] - 45]); })();
 export const australiaNZ = { main: auMain, nz: auNZ, invert: ([x, y]) => (x > 545 && y > 240 ? auNZ : auMain).invert([x, y]) };
+
+const naBox = { type: 'MultiPoint', coordinates: [[-17.5, 19], [-17.5, 38], [37, 38], [37, 19], [10, 38.8], [10, 18.3]] };
+export const northAfrica = geoConicConformal().parallels([22, 34]).rotate([-10, 0]).fitWidth(800, naBox);

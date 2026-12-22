@@ -2755,5 +2755,223 @@
    -42.44,
    "Grey River mouth"
   ]
+ },
+ "na": {
+  "Cairo": [
+   "Where the Nile's green ribbon fans out into the triangle of the delta.",
+   31.24,
+   30.05,
+   "Head of the Nile Delta"
+  ],
+  "Ismailia": [
+   "On the shore of a small lake midway along the straight waterway linking two seas.",
+   32.27,
+   30.6,
+   "Lake Timsah"
+  ],
+  "Suez": [
+   "At the very top of the long, narrow gulf that pokes north from the Red Sea.",
+   32.55,
+   29.97,
+   "Head of the Gulf of Suez"
+  ],
+  "Tanta": [
+   "Right in the middle of the green delta, between its two main river branches.",
+   31.0,
+   30.79,
+   "Middle of the Nile Delta"
+  ],
+  "Zagazig": [
+   "On the eastern edge of the green delta, where farmland meets desert.",
+   31.5,
+   30.59,
+   "Eastern Nile Delta"
+  ],
+  "Faiyum": [
+   "In a green oasis basin west of the Nile, beside a long lake.",
+   30.84,
+   29.31,
+   "Faiyum Oasis"
+  ],
+  "Luxor": [
+   "On a big bend of the Nile, with bare desert cliffs rising on the west bank.",
+   32.64,
+   25.69,
+   "Nile bend at Qena"
+  ],
+  "Esna": [
+   "On the Nile about 35 miles upriver (south) of the Qena bend.",
+   32.55,
+   25.29,
+   "Nile Valley"
+  ],
+  "Qena": [
+   "At the top of the Nile's big hairpin bend, where the river swings west.",
+   32.73,
+   26.16,
+   "Qena bend of the Nile"
+  ],
+  "Edfu": [
+   "On the Nile's west bank, roughly halfway from the Qena bend to the first big dam.",
+   32.87,
+   24.98,
+   "Nile Valley"
+  ],
+  "Kom Ombo": [
+   "Where the Nile valley widens into a green plain just north of the big reservoir.",
+   32.93,
+   24.45,
+   "Kom Ombo plain"
+  ],
+  "Sohag": [
+   "On the Nile where the green valley is wide, northwest of the hairpin bend.",
+   31.69,
+   26.56,
+   "Middle Nile Valley"
+  ],
+  "Marrakesh": [
+   "On a flat plain just north of a high, snowy mountain range.",
+   -7.98,
+   31.63,
+   "Haouz plain"
+  ],
+  "Casablanca": [
+   "On the Atlantic coast, the biggest port on that shore of North Africa.",
+   -7.59,
+   33.57,
+   "Atlantic coast"
+  ],
+  "Fez": [
+   "In a valley between two mountain ranges, inland from the Atlantic.",
+   -5.0,
+   34.02,
+   "Saïs plain"
+  ],
+  "Tangier": [
+   "On the narrow strait where Africa almost touches Europe.",
+   -5.83,
+   35.76,
+   "Mouth of the strait"
+  ],
+  "Agadir": [
+   "On a wide sandy bay where the mountains reach the Atlantic in the south.",
+   -9.6,
+   30.43,
+   "Bay of Agadir"
+  ],
+  "Essaouira": [
+   "On a windy Atlantic headland with a small island offshore.",
+   -9.76,
+   31.51,
+   "Atlantic headland"
+  ],
+  "Tunis": [
+   "Beside a shallow lagoon at the back of a wide bay facing Sicily.",
+   10.18,
+   36.81,
+   "Gulf and Lake of Tunis"
+  ],
+  "Sfax": [
+   "On the coast facing the Kerkennah Islands, on a flat shallow gulf.",
+   10.76,
+   34.74,
+   "Gulf of Gabès north shore"
+  ],
+  "Sousse": [
+   "On the east coast where the coastline bends south, about 75 miles south of the capital.",
+   10.64,
+   35.83,
+   "Gulf of Hammamet"
+  ],
+  "Bizerte": [
+   "On the northern tip of Africa, beside a big lake joined to the sea by a channel.",
+   9.87,
+   37.27,
+   "Lake Bizerte"
+  ],
+  "Gabès": [
+   "At the back of a deep gulf in the south, where an oasis meets the sea.",
+   10.1,
+   33.88,
+   "Head of the Gulf of Gabès"
+  ],
+  "Kairouan": [
+   "On a flat inland plain about 35 miles west of the east coast.",
+   10.1,
+   35.68,
+   "Kairouan plain"
+  ],
+  "Alexandria": [
+   "On a narrow strip of land between the sea and a lake, west of the delta.",
+   29.92,
+   31.2,
+   "Lake Mariout and the coast"
+  ],
+  "Damanhur": [
+   "On the western edge of the green delta, about 40 miles inland.",
+   30.47,
+   31.03,
+   "Western Nile Delta"
+  ],
+  "Rosetta": [
+   "Where the western branch of the Nile meets the sea.",
+   30.42,
+   31.4,
+   "Western Nile mouth"
+  ],
+  "Marsa Matruh": [
+   "On a sheltered lagoon on the desert coast, far west of the delta.",
+   27.24,
+   31.35,
+   "Matruh lagoon"
+  ],
+  "Kafr el-Sheikh": [
+   "In the northern delta, a few miles south of a big coastal lagoon.",
+   30.94,
+   31.11,
+   "Lake Burullus"
+  ],
+  "Damietta": [
+   "Near where the eastern branch of the Nile meets the sea.",
+   31.81,
+   31.42,
+   "Eastern Nile mouth"
+  ],
+  "Algiers": [
+   "Curving around a wide bay on the Mediterranean coast.",
+   3.06,
+   36.75,
+   "Bay of Algiers"
+  ],
+  "Tamanrasset": [
+   "Deep in the Sahara, at the foot of a dark volcanic massif.",
+   5.52,
+   22.79,
+   "Ahaggar massif"
+  ],
+  "Ghardaïa": [
+   "In a rocky river valley on a stony plateau at the Sahara's northern edge.",
+   3.67,
+   32.49,
+   "M'zab valley"
+  ],
+  "Oran": [
+   "On a bay in the far west of the coast, below a coastal mountain.",
+   -0.63,
+   35.7,
+   "Gulf of Oran"
+  ],
+  "Constantine": [
+   "On a rocky plateau cut by a deep gorge, about 50 miles inland in the east.",
+   6.61,
+   36.37,
+   "Rhumel gorge"
+  ],
+  "Djanet": [
+   "In a palm valley below a sandstone plateau, near the eastern border region.",
+   9.48,
+   24.56,
+   "Tassili plateau edge"
+  ]
  }
 }

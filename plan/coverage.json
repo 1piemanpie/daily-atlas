@@ -359,7 +359,13 @@
      ]
     }
    ],
-   "visits": []
+   "visits": [
+    {
+     "date": "2027-01-16",
+     "place": "South Algeria",
+     "day": "sahara"
+    }
+   ]
   },
   "ASM": {
    "name": "American Samoa",
@@ -4763,7 +4769,23 @@
      ]
     }
    ],
-   "visits": []
+   "visits": [
+    {
+     "date": "2027-01-11",
+     "place": "Cairo",
+     "day": "cairo"
+    },
+    {
+     "date": "2027-01-12",
+     "place": "Luxor",
+     "day": "luxor"
+    },
+    {
+     "date": "2027-01-15",
+     "place": "Alexandria",
+     "day": "alexandria"
+    }
+   ]
   },
   "SLV": {
    "name": "El Salvador",
@@ -10123,7 +10145,13 @@
      ]
     }
    ],
-   "visits": []
+   "visits": [
+    {
+     "date": "2027-01-13",
+     "place": "Central Morocco",
+     "day": "marrakesh"
+    }
+   ]
   },
   "MOZ": {
    "name": "Mozambique",
@@ -15606,7 +15634,13 @@
      ]
     }
    ],
-   "visits": []
+   "visits": [
+    {
+     "date": "2027-01-14",
+     "place": "North Tunisia",
+     "day": "tunisia"
+    }
+   ]
   },
   "TUR": {
    "name": "Turkey",
