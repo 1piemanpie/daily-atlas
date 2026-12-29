@@ -12257,7 +12257,78 @@
    "how": "grouped",
    "places": [
     {
-     "name": "West Portugal",
+     "name": "Northern Portugal",
+     "subs": [
+      "PT-03",
+      "PT-04",
+      "PT-13",
+      "PT-16",
+      "PT-17"
+     ],
+     "includes": [
+      "Braga",
+      "Bragança",
+      "Porto",
+      "Viana do Castelo",
+      "Vila Real"
+     ]
+    },
+    {
+     "name": "Central Portugal",
+     "subs": [
+      "PT-01",
+      "PT-05",
+      "PT-06",
+      "PT-09",
+      "PT-10",
+      "PT-14",
+      "PT-18"
+     ],
+     "includes": [
+      "Aveiro",
+      "Castelo Branco",
+      "Coimbra",
+      "Guarda",
+      "Leiria",
+      "Santarém",
+      "Viseu"
+     ]
+    },
+    {
+     "name": "Lisbon",
+     "subs": [
+      "PT-11",
+      "PT-15"
+     ],
+     "includes": [
+      "Lisboa",
+      "Setúbal"
+     ]
+    },
+    {
+     "name": "Alentejo",
+     "subs": [
+      "PT-02",
+      "PT-07",
+      "PT-12"
+     ],
+     "includes": [
+      "Beja",
+      "Évora",
+      "Portalegre"
+     ]
+    },
+    {
+     "name": "Algarve",
+     "subs": [
+      "PT-08"
+     ],
+     "includes": [
+      "Faro"
+     ]
+    },
+    {
+     "name": "Azores & Madeira",
      "subs": [
       "PT-20",
       "PT-30"
@@ -12266,66 +12337,21 @@
       "Azores",
       "Madeira"
      ]
-    },
-    {
-     "name": "Central Portugal (around Castelo Branco)",
-     "subs": [
-      "PT-05",
-      "PT-06",
-      "PT-10",
-      "PT-11",
-      "PT-12",
-      "PT-14"
-     ],
-     "includes": [
-      "Castelo Branco",
-      "Coimbra",
-      "Leiria",
-      "Lisbon",
-      "Portalegre",
-      "Santarém"
-     ]
-    },
-    {
-     "name": "Central Portugal (around Beja)",
-     "subs": [
-      "PT-02",
-      "PT-07",
-      "PT-08",
-      "PT-15"
-     ],
-     "includes": [
-      "Beja",
-      "Évora",
-      "Faro",
-      "Setúbal"
-     ]
-    },
-    {
-     "name": "Central Portugal (around Aveiro)",
-     "subs": [
-      "PT-01",
-      "PT-03",
-      "PT-04",
-      "PT-09",
-      "PT-13",
-      "PT-16",
-      "PT-17",
-      "PT-18"
-     ],
-     "includes": [
-      "Aveiro",
-      "Braga",
-      "Bragança",
-      "Guarda",
-      "Porto",
-      "Viana do Castelo",
-      "Vila Real",
-      "Viseu"
-     ]
     }
    ],
-   "visits": []
+   "visits": [
+    {
+     "date": "2027-01-22",
+     "place": "Lisbon",
+     "day": "lisbon"
+    },
+    {
+     "date": "2027-01-23",
+     "place": "Northern Portugal",
+     "day": "porto"
+    }
+   ],
+   "manual": true
   },
   "PRI": {
    "name": "Puerto Rico",
@@ -14134,7 +14160,28 @@
      ]
     }
    ],
-   "visits": []
+   "visits": [
+    {
+     "date": "2027-01-18",
+     "place": "Madrid",
+     "day": "madrid"
+    },
+    {
+     "date": "2027-01-19",
+     "place": "Catalonia",
+     "day": "catalonia"
+    },
+    {
+     "date": "2027-01-20",
+     "place": "Andalusia",
+     "day": "andalusia"
+    },
+    {
+     "date": "2027-01-21",
+     "place": "Basque Country",
+     "day": "basque"
+    }
+   ]
   },
   "PGA": {
    "name": "Spratly Is.",

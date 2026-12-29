@@ -40,3 +40,6 @@ export const australiaNZ = { main: auMain, nz: auNZ, invert: ([x, y]) => (x > 54
 
 const naBox = { type: 'MultiPoint', coordinates: [[-17.5, 19], [-17.5, 38], [37, 38], [37, 19], [10, 38.8], [10, 18.3]] };
 export const northAfrica = geoConicConformal().parallels([22, 34]).rotate([-10, 0]).fitWidth(800, naBox);
+
+const ibBox = { type: 'MultiPoint', coordinates: [[-10, 35.4], [-10, 44.2], [4.8, 44.2], [4.8, 35.4], [-2.6, 44.6], [-2.6, 35.0]] };
+export const iberia = geoConicConformal().parallels([37, 43]).rotate([2.6, 0]).fitWidth(800, ibBox);
