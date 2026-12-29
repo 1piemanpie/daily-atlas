@@ -2973,5 +2973,223 @@
    24.56,
    "Tassili plateau edge"
   ]
+ },
+ "ib": {
+  "Madrid": [
+   "On a high, dry plateau right in the middle of the peninsula, below a mountain range to the northwest.",
+   -3.7,
+   40.42,
+   "Center of the Meseta"
+  ],
+  "Alcalá de Henares": [
+   "On a small river about 20 miles east-northeast of the capital's sprawl.",
+   -3.36,
+   40.48,
+   "Henares valley"
+  ],
+  "Aranjuez": [
+   "A green patch of gardens where a big river crosses the dry plain, about 25 miles south of the capital.",
+   -3.6,
+   40.03,
+   "Tagus floodplain"
+  ],
+  "Segovia": [
+   "On the far (north) side of the mountain range northwest of the capital.",
+   -4.12,
+   40.94,
+   "North foot of the Guadarrama"
+  ],
+  "Ávila": [
+   "On a high plateau west of the capital, beyond the mountains.",
+   -4.7,
+   40.66,
+   "Amblés valley"
+  ],
+  "Guadalajara": [
+   "Along the same river valley as Alcalá, about 30 miles northeast of the capital.",
+   -3.17,
+   40.63,
+   "Henares valley"
+  ],
+  "Barcelona": [
+   "On the Mediterranean coast between two river mouths, with a ridge of hills behind it.",
+   2.17,
+   41.39,
+   "Between the Llobregat and Besòs"
+  ],
+  "Girona": [
+   "Where four rivers meet, about 20 miles inland, roughly 60 miles up the coast from the region's big port.",
+   2.82,
+   41.98,
+   "Onyar and Ter rivers"
+  ],
+  "Tarragona": [
+   "On the coast about 55 miles southwest of the region's biggest city.",
+   1.24,
+   41.12,
+   "Costa Daurada"
+  ],
+  "Lleida": [
+   "On a flat, irrigated plain in the west, beside a river flowing toward the Ebro.",
+   0.62,
+   41.62,
+   "Segre plain"
+  ],
+  "Figueres": [
+   "On a plain inland from a big bay near the French border.",
+   2.96,
+   42.27,
+   "Empordà plain and the Gulf of Roses"
+  ],
+  "Sitges": [
+   "On the coast where a rocky massif drops to the sea, south of the big city.",
+   1.81,
+   41.24,
+   "Garraf massif"
+  ],
+  "Seville": [
+   "On a big river that winds across a flat plain about 50 miles from the Atlantic.",
+   -5.98,
+   37.39,
+   "River plain"
+  ],
+  "Granada": [
+   "On a fertile plain at the foot of the peninsula's highest, snow-capped range.",
+   -3.6,
+   37.18,
+   "Sierra Nevada"
+  ],
+  "Córdoba": [
+   "Upriver from Seville on the same big river, where it meets dark hills to the north.",
+   -4.78,
+   37.89,
+   "Where the river meets the Sierra Morena"
+  ],
+  "Málaga": [
+   "On the Mediterranean coast, at the mouth of a river, with mountains right behind.",
+   -4.42,
+   36.72,
+   "Bay of Málaga"
+  ],
+  "Cádiz": [
+   "On a long, thin sand spit sticking out into a bay on the Atlantic coast.",
+   -6.29,
+   36.53,
+   "Bay of Cádiz"
+  ],
+  "Almería": [
+   "On a bay in the dry southeast, next to a huge sea of white greenhouses visible from space.",
+   -2.46,
+   36.83,
+   "Greenhouses of the Campo de Dalías"
+  ],
+  "Bilbao": [
+   "Along a winding estuary about 8 miles inland from the Bay of Biscay.",
+   -2.93,
+   43.26,
+   "Nervión estuary"
+  ],
+  "San Sebastián": [
+   "Around a small, round bay near the French border.",
+   -1.98,
+   43.32,
+   "Small round bay"
+  ],
+  "Vitoria-Gasteiz": [
+   "On a high, flat basin south of the coastal mountains, about 35 miles south of Bilbao.",
+   -2.67,
+   42.85,
+   "Álava plain"
+  ],
+  "Santander": [
+   "On a big sheltered bay facing north on the coast west of Bilbao.",
+   -3.8,
+   43.46,
+   "Bay of Santander"
+  ],
+  "Logroño": [
+   "On the Ebro River in a valley lined with vineyards, south of the mountains.",
+   -2.45,
+   42.46,
+   "Ebro valley"
+  ],
+  "Biarritz": [
+   "On the French coast where the long straight beach of the Landes ends.",
+   -1.56,
+   43.48,
+   "Southern end of the Landes coast"
+  ],
+  "Lisbon": [
+   "On the north shore of a huge estuary where the Tagus River meets the Atlantic.",
+   -9.14,
+   38.72,
+   "Tagus estuary"
+  ],
+  "Sintra": [
+   "Beside a small, wooded mountain range about 15 miles west-northwest of the capital.",
+   -9.39,
+   38.79,
+   "Sintra hills"
+  ],
+  "Cascais": [
+   "Near the tip of the coast west of the capital, where the estuary opens to the ocean.",
+   -9.42,
+   38.7,
+   "Mouth of the Tagus"
+  ],
+  "Setúbal": [
+   "On the north side of a second estuary south of the capital, below a ridge of hills.",
+   -8.89,
+   38.52,
+   "Sado estuary and Arrábida"
+  ],
+  "Évora": [
+   "On a rolling, dry plain about 80 miles east of the capital.",
+   -7.91,
+   38.57,
+   "Alentejo plain"
+  ],
+  "Óbidos": [
+   "Near a coastal lagoon about 50 miles north of the capital.",
+   -9.16,
+   39.36,
+   "Óbidos Lagoon"
+  ],
+  "Porto": [
+   "On the steep north bank of a river right where it enters the Atlantic.",
+   -8.62,
+   41.15,
+   "River mouth on the Atlantic"
+  ],
+  "Braga": [
+   "In a green valley about 30 miles northeast of the big river-mouth city.",
+   -8.43,
+   41.55,
+   "Cávado valley"
+  ],
+  "Guimarães": [
+   "In hilly country about 30 miles northeast of the big river-mouth city.",
+   -8.3,
+   41.44,
+   "Ave valley"
+  ],
+  "Viana do Castelo": [
+   "At a river mouth on the Atlantic, about 40 miles up the coast from the big city.",
+   -8.83,
+   41.69,
+   "Lima river mouth"
+  ],
+  "Aveiro": [
+   "On a big, flat coastal lagoon of channels and salt pans, about 40 miles south of the big city.",
+   -8.65,
+   40.64,
+   "Ria de Aveiro"
+  ],
+  "Vila Real": [
+   "In the mountains inland, above a deep river valley lined with terraces.",
+   -7.75,
+   41.3,
+   "Marão hills"
+  ]
  }
 }

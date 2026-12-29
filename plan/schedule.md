@@ -18,13 +18,13 @@ When a week is written, move it to "Done" with its places, then add a new week t
 | 2026-12-28 | hard | Australia & New Zealand | New South Wales, Victoria, Queensland, Western Australia, North Island, South Island |
 | 2027-01-04 | easy | US Southwest | Arizona, Nevada, Utah, Colorado, New Mexico, Oklahoma |
 | 2027-01-11 | hard | Egypt & North Africa | Cairo, Luxor, Marrakesh (Morocco), Tunisia, Alexandria, the Sahara (Algeria) |
+| 2027-01-18 | easy | Spain & Portugal | Madrid, Catalonia, Andalusia, the Basque Country, Lisbon, Porto & the north |
 
 The first three weeks were all easy, so the queue starts with a hard week and alternates from there.
 
 ## Queue
 | Week of | Tier | Region | Ideas for the six places |
 |---|---|---|---|
-| 2027-01-18 | easy | Spain & Portugal | Madrid, Catalonia, Andalusia, the Basque Country, Lisbon, Porto & the north |
 | 2027-01-25 | hard | South Korea & Taiwan | Seoul, Busan, Jeju, Taipei, Gyeongju, Kaohsiung |
 | 2027-02-01 | easy | Brazil (Carnival week) | Rio de Janeiro, São Paulo, Bahia, Amazonas, Minas Gerais, Rio Grande do Sul |
 | 2027-02-08 | hard | Nigeria & West Africa | Lagos, Ghana (Accra), Senegal (Dakar), Abuja, Côte d'Ivoire, Mali (Timbuktu) |
@@ -39,3 +39,4 @@ The first three weeks were all easy, so the queue starts with a hard week and al
 | 2027-04-12 | easy | US Pacific Northwest & Mountain West | Washington, Oregon, Idaho, Montana, Wyoming, Alaska |
 | 2027-04-19 | hard | Southern Africa | Cape Town (Western Cape), Johannesburg (Gauteng), KwaZulu-Natal, Namibia, Botswana, Victoria Falls (Zimbabwe & Zambia) |
 | 2027-04-26 | easy | Central America | Costa Rica, Panama, Guatemala, Belize, Honduras (Roatán), Nicaragua |
+| 2027-05-03 | hard | Central Asia & the Silk Road | Samarkand & Bukhara (Uzbekistan), Kazakhstan (Almaty), Kyrgyzstan, Tajikistan (the Pamirs), Turkmenistan, Mongolia (Ulaanbaatar) |
